@@ -1,0 +1,32 @@
+# Python and local builds
+__pycache__/
+*.py[cod]
+.venv/
+.build-deps/
+build/
+dist/
+*.spec
+*.egg-info/
+.pytest_cache/
+.env
+.env.*
+.DS_Store
+.idea/
+.vscode/
+
+# Private mail and generated deliverables must never enter source control.
+*.eml
+*.msg
+*.docx
+*.xlsx
+*.pdf
+*.zip
+*.exe
+*.bin
+*.log
+/probe*
+/qq_download_page.js
+/qq_*.py
+/test_*.py
+/verify_live_downloads.py
+/*.cmd

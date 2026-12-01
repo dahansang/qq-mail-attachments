@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Mail archive">
+  <rect width="128" height="128" rx="30" fill="#1469e8"/>
+  <rect x="20" y="33" width="88" height="63" rx="10" fill="#fff"/>
+  <path d="M24 39l40 30 40-30" fill="none" stroke="#1469e8" stroke-width="7" stroke-linejoin="round"/>
+  <rect x="79" y="65" width="31" height="43" rx="6" fill="#f5b742"/>
+  <path d="M94 69v27m-5-21h10m-10 9h10" stroke="#604000" stroke-width="3"/>
+  <rect x="90" y="95" width="9" height="8" rx="2" fill="none" stroke="#604000" stroke-width="3"/>
+</svg>
